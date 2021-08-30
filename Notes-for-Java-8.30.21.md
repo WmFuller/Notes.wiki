@@ -98,3 +98,17 @@ Example:
    -Dog myDog = new Dog();// Must create parent first, parent is object class.
     myDog.bark();
 
+-Instance variables
+   -name, size, color, breed// Not shared, Each object has its owm
+   -Dog myDog1 = new Dog();// name is independent of myDog2 name
+   -Dog myDog2 = new Dog();
+
+-Static variable
+   -Static int numDogs;// shared by all Dog objects so if changed by one object, the change is seen by all objects.
+-public int getSize() {
+   return size;
+ }
+-public static int getNumDogs() {
+   return numDogs;
+ }
+-Math.sqrt();// static method.
