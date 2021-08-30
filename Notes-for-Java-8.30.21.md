@@ -83,9 +83,18 @@ Example:
    -Dog myDog;// reference variable store and address.
    -myDog = new Dog();// new Dog() allocated memory for one dog object on the heap.
 
+-Common misunderstanding with object reference variables
+   -Dog bigDog = new Dog("Max", 80, "Black", "Lab");
+   -Dog tinyDog = new Dog("Tiny", 5, "White", "Terrier");
+   -This code created two separate objects.
+   -Dog bigDog = new Dog("Max", 80, "Black", "Lab");
+   -Dog tinyDog = bigDog;
+   -This code makes only one dog that has two reference variables.
+
 -Accessing an object's data and methods
    -Scanner input = new Scanner(System.in);
     System.out.println("Enter number Students");
     int numStudents - input.NextInt();// Accessing method in scanner using dot notation.
-   -Dog myDog = new Dog();
+   -Dog myDog = new Dog();// Must create parent first, parent is object class.
     myDog.bark();
+
