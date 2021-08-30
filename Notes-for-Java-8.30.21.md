@@ -50,3 +50,30 @@ Example:
        }
     }// Note no "static" keyword
 
+    public void bark() {
+       System.out.println("Ruff ruff!!");
+    }
+
+-Layout of code
+   -Place all classes in one file.
+   -Public class Assignment2 {
+       public static void main(.....) {
+       }//Main
+    }//Assignment2, All other classes go after the end of assignment2.
+   -class Dog {// No public keyword
+
+    }
+
+-Constructors
+   -Special method used to create an object.
+   -Must have same name as the class.
+   -Does not have a return type not even void.
+   -Invoked using the new operator.
+   -Creating an object is called instantiation.
+   -Can be overloaded;
+   -Not necessary to include, java will provide default if there is no constructor.
+
+-Dog myDog = new Dog();
+
+-Scanner userInput = new Scanner(System.in);// Scanner(System.in) is a constructor, new invokes constructor, userInput reference var that stores Scanner 
+ address.
