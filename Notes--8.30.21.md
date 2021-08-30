@@ -21,3 +21,5 @@ something to look up for review %d, %p
 
 scanf("%d, &integer") 
 
+Stacks: data is put into a stack and only the data on top can be popped off, meaning that if you want something deep in the stack you have to pop everything on top of the it.
+
