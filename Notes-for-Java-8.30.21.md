@@ -77,3 +77,15 @@ Example:
 
 -Scanner userInput = new Scanner(System.in);// Scanner(System.in) is a constructor, new invokes constructor, userInput reference var that stores Scanner 
  address.
+
+-Object Reference Variables
+   -int value = 5;// Primitive integer variable.
+   -Dog myDog;// reference variable store and address.
+   -myDog = new Dog();// new Dog() allocated memory for one dog object on the heap.
+
+-Accessing an object's data and methods
+   -Scanner input = new Scanner(System.in);
+    System.out.println("Enter number Students");
+    int numStudents - input.NextInt();// Accessing method in scanner using dot notation.
+   -Dog myDog = new Dog();
+    myDog.bark();
