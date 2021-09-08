@@ -23,3 +23,7 @@
 * Animal myAnimal = new Annimal(); <= cannot do! Error!
 *Animal[] myAnimals = new Animal[5]; <= works
 * This does not create any animals, this only allocates memory for an array that will store address to Animals on the heap.
+4. Concrete class vs Abstract class
+* Concrete <= Specific enough to instantiate (Create an instance of). <= Assignment 2 (But actor could be abstract).
+* Abstract <= Not specific enough to instantiate <= need polymorphism (Assignment 3).
+5. Abstract method
