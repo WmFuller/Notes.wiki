@@ -3,7 +3,7 @@
 2. object state and behavior
 *-object state
 *   -Properties that define an object.
-*   -Thang an object knows.
+*   -Things an object knows.
 *   -Dog object: name, color, size.
 *   -Data fields, Instance Variables, Attributes.
 *-Behaviors (methods) that operate on the object
