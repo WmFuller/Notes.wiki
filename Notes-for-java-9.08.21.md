@@ -102,7 +102,7 @@
 ***
 
 8. Example 2
- <abstract class Animal {
+* abstract class Animal {
 *   private String name;
 *   private double weight;
 *   private String food;
@@ -123,8 +123,15 @@
 *   public void sleep() {
 *      System.out.println("...");
 *   }
- }// Hippo> 
+* }// Hippo
 * Note:
 * Everything is same as with concrete classes!
 * Animal is still a Superclass (parent).
 * Hippo is still a subclass (child).
+
+***
+
+9. Rules
+* As soon as you place one method defined as abstract, the class must be define as abstract.
+* An abstract class may contain abstract methods AND concrete methods .
+* When extending an abstract class the subclass (child) must implement all abstract methods or be defined as abstract.
