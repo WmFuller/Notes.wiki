@@ -59,10 +59,10 @@
 7. Example
 * public class ShapeTester {
 *    public static void main() {
-*    
-*    
-*    
-*    
+*       Shape shape1 = new Circle(3);
+*       Shape shape2 = new Rectangle(5,3);
+*       display (shape1);
+*       display (shape2);
 *    }
 *    public static void displayShape(Shape, aShape) {
 *       System.out.println();
