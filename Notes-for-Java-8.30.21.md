@@ -22,7 +22,7 @@
 *   -Memory is allocated on the heap.
 *
 *Example:
-Class Dog {
+`Class Dog {
     private String name;// Instance variables
     private int size;
     private String color;
@@ -38,7 +38,7 @@ Class Dog {
        this.color=color:
        this.breed=breed;
     }
-
+`
 // Getters and setters --------------
     public int getSize() {
        return size;
