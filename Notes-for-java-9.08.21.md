@@ -145,6 +145,16 @@
 ***
 
 11. Why interfaces
-a. Use to achieve abstraction
-* Seperate the what to do (interface), from the how to do it (implementation).
+* Use to achieve abstraction
+* Separate the what to do (interface), from the how to do it (implementation).
 * Helps create flexible code.
+
+***
+
+12. ArrayList 
+* Like an array
+* - The ArrayList used to store a list of objects.
+* Unlike an array
+* -ArrayList size is not fixed.
+* -ArrayList size grows dynamically as objects are added.
+* First generic data structure
