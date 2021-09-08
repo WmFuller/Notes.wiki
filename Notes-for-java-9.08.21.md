@@ -5,3 +5,7 @@
 * Meaning that you cannot use the new operator to create an instance of it.
 * Must be extended to be of any use.
 * -Abstract class defines the behavior, while subclasses implement that behavior.
+`class Animal{`
+`Public Animal() {`
+`}`
+`}`
