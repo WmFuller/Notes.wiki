@@ -56,3 +56,33 @@
 
 *** 
 
+7. Example
+* public class ShapeTester {
+*    public static void main() {
+*    
+*    
+*    
+*    
+*    }
+*    public static void displayShape(Shape, aShape) {
+*       System.out.println();
+*    }
+* }
+* abstract class Shape {
+*    private Date dateCreated;
+*    public Shape() {
+*       dateCreated = new Date();
+*    }
+*    public Date getDate() {
+*       return dateCreated;
+*    }
+*    public abstract double getArea();
+* }// Shape
+* class Circle extends Shape {
+*    private double radius;
+*    public Circle() {
+*    }
+*    public double getArea() {
+*       return radius * radius * Math.PI;
+*    }
+* }
