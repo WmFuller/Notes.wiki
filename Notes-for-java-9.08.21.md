@@ -98,3 +98,26 @@
 *       return width * height;
 *    }
 * }// Rectangle
+8. Example 2
+* abstract class Animal {
+*   private String name;
+*   private double weight;
+*   private String food;
+*   public Animal() {
+*   }
+*   public abstract void eat();
+*   public abstract void sleep();
+* }// Animal
+* class Hippo extends Animal { <= Hippo is concrete!
+*   public Hippo() {
+*                   <= There is a call to super in here
+*   ]
+*   @override
+*   public void eat() {
+*      System.out.println("Hippo is eating);
+*   }
+*   @override
+*   public void sleep() {
+*      System.out.println("...");
+*   }
+* }// Hippo
