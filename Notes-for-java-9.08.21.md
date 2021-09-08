@@ -76,17 +76,17 @@
 *    public Date getDate() {
 *       return dateCreated;
 *    }
-*    public abstract double getArea();
+*    public abstract double getArea(); // Force all subclasses to provide implementation for getArea
 * }// Shape
 * class Circle extends Shape {
 *    private double radius;
 *    public Circle(double radius) {
 *       this.radius = radius;
 *    }
-*    public double getArea() {
+*    public double getArea() {// getArea
 *       return radius * radius * Math.PI;
 *    }
-* }
+* }//Circle
 * class Rectangle extends Shape {
 *    private double width;
 *    private double height;
@@ -94,7 +94,7 @@
 *       this.width = width;
 *       this.height = height;
 *    }
-*    public double getArea() {
+*    public double getArea() {// getArea
 *       return width * height;
 *    }
-* }
+* }// Rectangle
