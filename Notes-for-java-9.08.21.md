@@ -1,4 +1,7 @@
 * Notes for java 9.08.21
+
+***
+
 1. Abstract classes
 * A class that represents a generic concept.
 * Cannot be instantiated.
@@ -19,6 +22,9 @@
 2. Why abstract classes
 * What does the animal look like? <= cannot describe <= when an object doesn't make or have a clear meaning <= make class abstract.
 * Subclass can describe the object.
+* When a class is meant to express an interface.
+* The implementation for methods may not be known until Subclasses are created.
+* Leaving it to the subclasses to provide functionality, creates great flexibility.
 
 ***
 
@@ -29,7 +35,24 @@
 * Animal myAnimal = new Annimal(); <= cannot do! Error!
 *Animal[] myAnimals = new Animal[5]; <= works
 * This does not create any animals, this only allocates memory for an array that will store address to Animals on the heap.
+
+***
+
 4. Concrete class vs Abstract class
 * Concrete <= Specific enough to instantiate (Create an instance of). <= Assignment 2 (But actor could be abstract).
 * Abstract <= Not specific enough to instantiate <= need polymorphism (Assignment 3).
+
+***
+
 5. Abstract method
+* A method with no body, no code.
+* Contains only a declaration. 
+* Must be overridden to be of any use.
+
+***
+
+6. Defining an Abstract method
+* Public abstract void eat(); <= void return type can be anything. <= no code in method, ends with ;
+
+*** 
+
