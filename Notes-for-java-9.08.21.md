@@ -102,7 +102,7 @@
 ***
 
 8. Example 2
-* <abstract class Animal {
+ <abstract class Animal {
 *   private String name;
 *   private double weight;
 *   private String food;
@@ -123,7 +123,7 @@
 *   public void sleep() {
 *      System.out.println("...");
 *   }
-* }// Hippo> 
+ }// Hippo> 
 * Note:
 * Everything is same as with concrete classes!
 * Animal is still a Superclass (parent).
