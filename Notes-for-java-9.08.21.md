@@ -13,9 +13,15 @@
 *   public hippo {
 *   }
 * }
+
+***
+
 2. Why abstract classes
 * What does the animal look like? <= cannot describe <= when an object doesn't make or have a clear meaning <= make class abstract.
 * Subclass can describe the object.
+
+***
+
 3. Define an abstract class
 * abstract class Animal {
 * //contents
