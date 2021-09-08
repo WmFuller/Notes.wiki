@@ -7,3 +7,5 @@
 * while ((getchar()) != '\n');
 * if (validScanInput != 1);
 *
+2. Algorithms
+* 
