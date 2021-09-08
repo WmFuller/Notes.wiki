@@ -1,5 +1,4 @@
-1. Boolean data type
-*the c standard includes a boolean type represented by the keyword _Bool.
-*In java, you cannot cast from ints to boolean or boolean to int but in C you can.
-`int height = 72;
-int weight = 190;`
+1. Secure coding
+*use unsigned integers for any integer values that ONLY store non-negatives values such as counters.
+*Formatting is important.
+*Arithmetic overflow, adding 2 integers that result in a value too large to store in the int variable sum.
