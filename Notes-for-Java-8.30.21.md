@@ -1,12 +1,12 @@
-Review for classes and objects
+1. Review for classes and objects
 
-object state and behavior
--object state
-   -Properties that define an object.
-   -Thang an object knows.
-   -Dog object: name, color, size.
-   -Data fields, Instance Variables, Attributes.
--Behaviors (methods) that operate on the object
+2. object state and behavior
+*-object state
+*   -Properties that define an object.
+*   -Thang an object knows.
+*   -Dog object: name, color, size.
+*   -Data fields, Instance Variables, Attributes.
+*-Behaviors (methods) that operate on the object
    -Things an object does.
    -Dog object: bark, sit, fetch.
 
