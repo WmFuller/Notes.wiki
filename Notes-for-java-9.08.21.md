@@ -158,3 +158,6 @@
 * -ArrayList size is not fixed.
 * -ArrayList size grows dynamically as objects are added.
 * First generic data structure
+* Because it is generic must us angle brackets when defining <>.
+* Must import java.util.ArrayList to use.
+* With ArrayLists the .size() method is used instead of .length that is used with normal arrays.
