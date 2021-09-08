@@ -1,2 +1,2 @@
-Notes for 9.08.21
+*Notes for 9.08.21
 1. 
