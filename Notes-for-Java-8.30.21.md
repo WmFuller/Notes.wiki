@@ -21,7 +21,7 @@
 *   -Create using new operator.
 *   -Memory is allocated on the heap.
 *
-4. Example:
+Example:
 -Class Dog {
     private String name;// Instance variables
     private int size;
