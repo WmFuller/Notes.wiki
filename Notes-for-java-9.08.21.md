@@ -135,3 +135,16 @@
 * As soon as you place one method defined as abstract, the class must be define as abstract.
 * An abstract class may contain abstract methods AND concrete methods .
 * When extending an abstract class the subclass (child) must implement all abstract methods or be defined as abstract.
+
+***
+
+10. Interfaces
+* A java class, contains 100% abstract methods.
+* (In java8 you can include default and static methods, but we're not doing this).
+
+***
+
+11. Why interfaces
+a. Use to achieve abstraction
+* Seperate the what to do (interface), from the how to do it (implementation).
+* Helps create flexible code.
