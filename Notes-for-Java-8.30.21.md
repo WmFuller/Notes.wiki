@@ -7,21 +7,21 @@
 *   -Dog object: name, color, size.
 *   -Data fields, Instance Variables, Attributes.
 *-Behaviors (methods) that operate on the object
-   -Things an object does.
-   -Dog object: bark, sit, fetch.
-
-Class vs. Object
--Class
-   -Defines properties and behaviors.
-   -Does not allocate memory.
-   -A class is not an object, it is used to construct an object, it's the blueprint.
-   -Can create more than one object from class.
--Object
-   -Represents an entity (car, house, dog).
-   -Create using new operator.
-   -Memory is allocated on the heap.
-
-Example:
+*   -Things an object does.
+*   -Dog object: bark, sit, fetch.
+*
+3. Class vs. Object
+*-Class
+*   -Defines properties and behaviors.
+*   -Does not allocate memory.
+*   -A class is not an object, it is used to construct an object, it's the blueprint.
+*   -Can create more than one object from class.
+*-Object
+*   -Represents an entity (car, house, dog).
+*   -Create using new operator.
+*   -Memory is allocated on the heap.
+*
+4. Example:
 -Class Dog {
     private String name;// Instance variables
     private int size;
