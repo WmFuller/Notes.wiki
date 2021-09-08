@@ -6,6 +6,6 @@
 * Must be extended to be of any use.
 * -Abstract class defines the behavior, while subclasses implement that behavior.
 * class Animal { 
-   public Animal{
-   }
-}
+*   public Animal{
+*   }
+* }
