@@ -98,6 +98,9 @@
 *       return width * height;
 *    }
 * }// Rectangle
+
+***
+
 8. Example 2
 * abstract class Animal {
 *   private String name;
