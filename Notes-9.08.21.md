@@ -6,6 +6,5 @@
 * validScanInput = scanf("%If",&hours);
 * while ((getchar()) != '\n');
 * if (validScanInput != 1);
-*
 2. Algorithms
 * 
