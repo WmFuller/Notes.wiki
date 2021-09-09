@@ -153,7 +153,7 @@
 
 12. ArrayList 
 * Like an array
-* - The ArrayList used to store a list of objects.
+* -The ArrayList used to store a list of objects.
 * Unlike an array
 * -ArrayList size is not fixed.
 * -ArrayList size grows dynamically as objects are added.
