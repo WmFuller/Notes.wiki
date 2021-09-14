@@ -1,0 +1,2 @@
+* Make a switch statement that adds up each of the inputted letter grades, and then after multiplies each of the respective counters with their grade percent numbers.
+* After this make part of the code that rejects any non functional characters entered into the program and ignores spaces, enters, tabs, and newlines.
