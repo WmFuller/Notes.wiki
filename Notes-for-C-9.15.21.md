@@ -33,3 +33,8 @@
 * => C does this automatically.
 * => Coercion can lead to incorrect results, when using the math library ints will be turned into doubles by C
 * => problems arise when downcasting.
+* => going from larger to smaller, it will result in the program printing a zero.
+* mixed expression types, coverts all other variables to the larger type.
+* 
+* [Before turning in programs, clean up the warnings, except the ones about scanf_s]
+* When passing the value of a variable, you do not pass the variable, only the address which as the data within.
