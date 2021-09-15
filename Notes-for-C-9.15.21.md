@@ -19,3 +19,17 @@
 * You can declare a int variable and then put it into a float.
 * Java throws an error when you try and put a float into an int.
 * C allows you to do that, even though you will cause problems by doing so.
+*
+* Widening, C widens variables automatically.
+* Narrowing, C narrows variables automatically, if you enter a float such as 5.6 and have C print it as an it, C will drop everything after the decimal.
+* This includes 10/4, if printed as an int the output will be 2.
+* [Be very carful about casting and format specifiers].
+*
+* Function prototypes
+* Include function prototypes for all functions to take advantage of C's type-checking capabilities.
+* Include parameter names in function prototypes for documentation purposes.
+* Coercion of arguments, i.e., the forcing of arguments.
+* => forcing of arguments to the appropriate type.
+* => C does this automatically.
+* => Coercion can lead to incorrect results, when using the math library ints will be turned into doubles by C
+* => problems arise when downcasting.
