@@ -38,3 +38,12 @@
 * 
 * [Before turning in programs, clean up the warnings, except the ones about scanf_s]
 * When passing the value of a variable, you do not pass the variable, only the address which as the data within.
+*
+* Pass by value
+* Pass by value which means when providing an argument to a function a copy of the argument is sent to the function using this process:
+* => The argument is fully evaluated.
+* => A copy of that value is placed into the parameter variable.
+* => Because only a copy is sent.
+*
+* If you declare a variable as static, the memory will remember the value no matter what.
+* Static variables are stored in memory outside of the main program.
