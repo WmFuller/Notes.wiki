@@ -47,3 +47,7 @@
 *
 * If you declare a variable as static, the memory will remember the value no matter what.
 * Static variables are stored in memory outside of the main program.
+*
+* By default, C is pass by value for.
+* But C does have pass by reference.
+* Passing by reference allows you to read data from big data without making a copy.
