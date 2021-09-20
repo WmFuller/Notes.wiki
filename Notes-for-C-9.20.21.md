@@ -12,16 +12,16 @@
 * Scope of an identifier is the section of a program that an identifier
 * 
 *
-* int Square(int);// prototype for function square
-*
-* int main()
-* {
-*    int a = 10; // value to square (local automatic variable)
-*
-*    printf("%d squared: %d\n", a, square(a));
-* }
-*
-* int square(int x)
-* {
-*    return x * x;
-* }
+> int Square(int);// prototype for function square
+>
+> int main()
+> {
+>    int a = 10; // value to square (local automatic variable)
+>
+>    printf("%d squared: %d\n", a, square(a));
+> }
+>
+> int square(int x)
+> {
+>    return x * x;
+> }
