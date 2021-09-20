@@ -38,4 +38,6 @@
 * The call stack is used to keep track of active functions
 * Stacks are last in, first out (LIFO) last item pushed onto the is the first item popped off
 * function on the top of the stack is the current executing method.
-* 
+***
+5. Before next class: Practice for Assignment 04 design
+* Follow the steps you used to set up your first project and create a new project for assignment 04
