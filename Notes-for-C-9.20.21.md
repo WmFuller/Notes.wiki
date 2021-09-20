@@ -31,3 +31,11 @@
 >    return x * x;
 >
 > }
+***
+4. Function call stack and stack frames
+* Stack is a data structure in computer science that supports the function call/return mechanism
+* How the OS keeps track of everything
+* The call stack is used to keep track of active functions
+* Stacks are last in, first out (LIFO) last item pushed onto the is the first item popped off
+* function on the top of the stack is the current executing method.
+* 
